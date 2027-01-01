@@ -10,7 +10,6 @@
   <a href="https://ko-fi.com/fletchgstoneapps"><img src="https://img.shields.io/badge/Ko--fi-0d9488?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Ko-fi"></a>
 </p>
 
-<p align="center">Small, free Linux desktop apps that do one job and do it well. No ads, no accounts, no tracking, and all of it is open source.</p>
 
 <table>
   <tr>
