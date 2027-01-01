@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="gStone Apps. Linux tools that earn their place on your desktop. Free, open source, no tracking." width="1280">
+  <img src="banner.png" alt="gStone Apps. Practical, useful apps for your Linux desktop. Free, open source, no tracking." width="1280">
 </p>
 
 <p align="center">
