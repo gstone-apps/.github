@@ -9,7 +9,7 @@ Small, free Linux desktop apps that do one job and do it well. No ads, no accoun
 | [Sound Equaliser](https://github.com/gstone-apps/gstone-sound-equaliser) | Set-and-forget 10-band system-wide equaliser and balance control (PipeWire) | [AppImageHub](https://www.appimagehub.com/p/2385585/) / [Releases](https://github.com/gstone-apps/gstone-sound-equaliser/releases/latest) |
 | [Hardware Audit](https://github.com/gstone-apps/gstone-hardware-audit) | Hardware audit and insurance list for your home computers and kit | [AppImageHub](https://www.appimagehub.com/p/2385947/) / [Releases](https://github.com/gstone-apps/gstone-hardware-audit/releases/latest) |
 | [IP Widget](https://github.com/gstone-apps/gstone-ip-widget) | Plasma 6 panel widget showing Wi-Fi, LAN and Tailscale IPv4 addresses | [KDE Store](https://store.kde.org/p/2383632/) |
-| [WoT Replay Player](https://github.com/gstone-apps/gstone-wot-replay-player) | Simple Linux app to find and play World of Tanks replays | [Releases](https://github.com/gstone-apps/gstone-wot-replay-player/releases/latest) |
+| [WoT Replay Player](https://github.com/gstone-apps/gstone-wot-replay-player) | Find and play World of Tanks replays on Linux and Windows | [Releases](https://github.com/gstone-apps/gstone-wot-replay-player/releases) |
 
 Each release is tested on clean machines before it goes up.
 
